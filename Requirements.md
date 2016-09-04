@@ -1,4 +1,4 @@
-Server requirements:
+# Server requirements:
 * Mysql >= 5.7
 * PHP >= 5.6
     * GD2
